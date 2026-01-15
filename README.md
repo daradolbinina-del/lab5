@@ -20,10 +20,12 @@
 6. **Конец**
    
 ### Блок-схема
-<img width="390" height="616" alt="image" src="https://github.com/user-attachments/assets/bf0363d8-6183-4bb2-bafe-ad2feb6acfb0" />
+<img width="428" height="537" alt="image" src="https://github.com/user-attachments/assets/3203be0c-33ac-4615-81da-5ada700e9297" />
+
 
 
 ## 2. Реализация программы
+```
 #define _CRT_SECURE_NO_WARNINGS
 #define _USE_MATH_DEFINES
 #include <locale.h>
@@ -64,16 +66,8 @@ int main() {
 	float rezult3 = chislitel3 / znamenatel3;
 	printf("F(1.9, -1.0) = %f\n", rezult3);
 }
+```
 
 ## 3. Результаты работы программы
-введите x:1,2223
-введите y:3,4343
-Введеные значения:x = 1,222300, y = 3,434300
-F(1,222300, 3,434300) = 0,004029
-Контрольные примеры:
-x2 = 1,900000 ,y2 = -1,000000
-F(1.9, -1.0) = 0,091668
-x3 = 1,600000 ,y3 = -0,005701
-F(1.9, -1.0) = 0,000498
 
 <img  src="https://raw.githubusercontent.com/wyrtwwr/email-assets/refs/heads/main/lab5_consl.jpg" width="981" height="266">
